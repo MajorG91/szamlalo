@@ -1,0 +1,23 @@
+.container{
+    min-height: 100vh;
+    background: #c28dbd;
+    background: linear-gradient(90deg,rgba(194, 141, 189, 1) 0%, rgba(87, 121, 199, 1) 47%, rgba(157, 237, 83, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 7px;
+    border: none;
+}
+button:hover{
+    background-color: rgb(91, 91, 188);
+}

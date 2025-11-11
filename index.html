@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="szamlalo.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <button onclick="change(this)">-</button>
+            <div id="szamlalo">0</div>
+            <button onclick="change(this)">+</button>
+        </div>
+    </div>
+    <script>
+        const szamlaloDiv=document.getElementById("szamlalo")
+        let szamlalo=0
+        function change(domObj){
+            console.log(domObj.textContent);
+            const operator=domObj.textContent
+            if(operator == "+")szamlalo++
+            else szamlalo--
+            szamlaloDiv.textContent=szamlalo
+            if(szamlalo<0){
+                szamlaloDiv.style.color = "red"
+            }else{
+                szamlaloDiv.style.color = "green"
+            }
+        }
+    </script>
+</body>
+</html>
