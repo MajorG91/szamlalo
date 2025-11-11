@@ -1,7 +1,6 @@
 .container{
     min-height: 100vh;
-    background: #c28dbd;
-    background: linear-gradient(90deg,rgba(194, 141, 189, 1) 0%, rgba(87, 121, 199, 1) 47%, rgba(157, 237, 83, 1) 100%);
+    background: gray;
     display: flex;
     justify-content: center;
     align-items: center;
